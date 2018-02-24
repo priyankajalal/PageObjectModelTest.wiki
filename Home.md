@@ -7,5 +7,5 @@ It is a good practice to use @CatcheLookup BUT if the page gets refreshed or som
 So it should be used only when we are sure that the element wont get changed at all. 
 
 ## 2.WebDriver Fire Event
-This is used to generate Selenium action logs.Just add WebEventListener class to the Utility package.This class contains many methods which will give proper console logs.Whenever any action like click(), sendKeys() etc are performed it will properly write on the log that what all happened in the script. This is important for Tracking purpose, which can be done from console.
+This is used to generate Selenium action logs.Just add WebEventListener class to the Utility package.This class contains many methods which will give proper console logs.Whenever any action like click(), sendKeys() etc are performed it will properly write on the log that what all happened in the script. This is important for Tracking purpose, which can be done from console.It also throws an error if any exception is encountered and can be customized to take screenshots whenever any exception comes.
 
